@@ -165,3 +165,10 @@ jdbc:h2:mem:shopping_cart_db
 
 In `/src/main/resources/application.properties` file it is possible to change both
 web interface url path, as well as the datasource url.
+
+
+## DevOps Practice
+
+This repository is used for practicing end-to-end DevOps CI/CD pipelines
+with GitHub, Jenkins, Docker, and AWS.
+
